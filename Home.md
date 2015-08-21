@@ -3,7 +3,7 @@ Welcome to the ForSyDe-Eclipse wiki!
 At the moment, this wiki is used as the documentation medium for the ForSyDe-Eclipse project.
 
 ## ForSyDe-Eclipse Tutorials
-- A basic tutorial: An MDE-assisted design scenario using ForSyDe-Eclipse
+- [A basic tutorial](BasicTutorial): An MDE-assisted design scenario using ForSyDe-Eclipse
 
 ## Background knowledge
 If you would like to contribute to ForSyDe or know more about EMF and respective technologies used in ForSyDe-Eclipse, The following material are suggested for reading.
